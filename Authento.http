@@ -1,0 +1,6 @@
+@Authento_HostAddress = http://localhost:5110
+
+GET {{Authento_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
